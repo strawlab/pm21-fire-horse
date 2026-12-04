@@ -1,0 +1,15 @@
+time_h;strain;OD600 (AU)
+0;wild type;0,05
+0;mutant;0,05
+1;wild type;0,08
+1;mutant;0,06
+2;wild type;0,15
+2;mutant;0,09
+3;wild type;0,30
+3;mutant;-1
+4;wild type;0,55
+4;mutant;0,22
+5;wild type;0,80
+5;mutant;0,33
+6;wild type;0,95
+6;mutant;0,45
